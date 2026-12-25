@@ -5,6 +5,7 @@ import HomeCarousel from '../components/HomeCarousel';
 import ClientSection from '../components/clientSection';
 import TeamSection from '../components/teamSection';
 import Footer from '../components/footer';
+import OurchallangeSection from '../components/OurChallengeSection';
 
 
 
@@ -15,6 +16,7 @@ const HomePage = () => {
     <div className="w-full h-full bg-white">
       <HomeCarousel />
       <PromiseSection />
+      <OurchallangeSection />
       <CoreValueSection />
       <ProjectSection />
       <TeamSection />
