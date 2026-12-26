@@ -334,11 +334,17 @@ export const ongoingProjects: CompanyProjects[] = [
         ],
     },
     {
-        company: "VERGER DELPORTE U.A.E LTD",
-        logo: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/logo.png",
+         company: "VERGER DELPORTE U.A.E LTD",
+        logo:"/ongoing-projects/VERGER DELPORTE U.A.E LTD/logo.png",
         projects: [
-            { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img1.jpg", title: "Sheikh Zayed Cricket Stadium" },
-            { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img2.png", title: "Palm Jumeirah Villa Project" },
+            { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img1.png", title: "Rashid Yachts & Marina Development Ocean Point" },
+            { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img2.png", title: "Rashid Yachts & Marina Development Clear Point" },
+            { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img3.png", title: "Khalifa University Student Accommodation" },
+             { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img4.PNG", title: "Damac Riverside" },
+             { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img5.png", title: "Reeman Phase 2 Project " },
+             { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img6.png", title: "Damac Lagoons - Malta Cluster – Phase 1 & 2" },
+             { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img7.png", title: "Monte Carlo – DAMAC Lagoos Master Devlopment " },
+             { image: "/ongoing-projects/VERGER DELPORTE U.A.E LTD/img8.png", title: "Mykonos – Damac Lagoos Master Devlopment" },
         ],
     },
     {
@@ -352,10 +358,11 @@ export const ongoingProjects: CompanyProjects[] = [
     },
     {
         company: "SPECTRUM CUBE",
-        logo: "/ongoing-projects/SPECTRUM CUBE/logo.png",
+        logo:"/ongoing-projects/SPECTRUM CUBE/logo.png",
         projects: [
-            { image: "/ongoing-projects/SPECTRUM CUBE/img1.png", title: "Sharjah Oasis Mall" },
-            { image: "/ongoing-projects/SPECTRUM CUBE/img2.png", title: "Maryam Island Development" },
+            { image: "/ongoing-projects/SPECTRUM CUBE/img2.png", title: "Murjan Al Saadiyat Project , UAE." },
+            { image: "/ongoing-projects/SPECTRUM CUBE/img1.png", title: "Central Business District Phase-1" },
+             { image: "/ongoing-projects/SPECTRUM CUBE/sp3.jpeg", title: "AIRCRAFT HANGAR 1067 @ UUDS DWC AIRPORT PLOT NO. AC-F-15" },
         ],
     },
     {
@@ -369,11 +376,11 @@ export const ongoingProjects: CompanyProjects[] = [
         ],
     },
     {
-        company: "EMT ELECTROMECHNICAL WORKS L.L.C",
-        logo: "/ongoing-projects/EMT ELECTROMECHNICAL WORKS L.L.C/logo.jpg",
+       company: "EMT ELECTROMECHNICAL WORKS L.L.C",
+        logo:"/ongoing-projects/EMT ELECTROMECHNICAL WORKS L.L.C/logo.jpg",
         projects: [
-            { image: "/ongoing-projects/EMT ELECTROMECHNICAL WORKS L.L.C/img1.png", title: "2B+G+3 Floors+RF+TF On Plat No.2140909,Al Garhoud. Dubai, UAE." },
-            { image: "/ongoing-projects/EMT ELECTROMECHNICAL WORKS L.L.C/img2.png", title: "Jewel of the Creek, Dubai, UAE." },
+            { image: "/ongoing-projects/EMT ELECTROMECHNICAL WORKS L.L.C/img1.png", title: "ICONIC TOWER" },
+            { image: "/ongoing-projects/EMT ELECTROMECHNICAL WORKS L.L.C/img2.png", title: "SOUTH BAY RESIDENTIAL DISTRICT" },
         ],
     },
 
