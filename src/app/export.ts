@@ -325,10 +325,12 @@ export const completedProjects: CompanyProjects[] = [
 
 export const ongoingProjects: CompanyProjects[] = [
     {
-        company: "GRANADA EUROPE CONSTRUCTION LLC",
-        logo: "/ongoing-projects/GRANADA EUROPE CONSTRUCTION LLC/logo.png",
+         company: "GRANADA EUROPE CONSTRUCTION LLC",
+        logo:"/ongoing-projects/GRANADA EUROPE CONSTRUCTION LLC/logo.png",
         projects: [
-            { image: "/ongoing-projects/GRANADA EUROPE CONSTRUCTION LLC/img1.png", title: "AL MARYAH VISTA 1&2" },
+            { image: "/ongoing-projects/GRANADA EUROPE CONSTRUCTION LLC/img1.png", title: "Mercedes-Benz" },
+             { image: "/ongoing-projects/GRANADA EUROPE CONSTRUCTION LLC/img2.png", title: "Binghatti Hills" },
+            { image: "/ongoing-projects/GRANADA EUROPE CONSTRUCTION LLC/img3.png", title: "Ghost by Binghatti" },
         ],
     },
     {
