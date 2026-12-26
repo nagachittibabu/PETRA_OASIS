@@ -29,7 +29,7 @@ const OurchallangeSection = () => {
                         data-aos="fade-up"
                         className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 text-center mb-16 sm:mb-20"
                     >
-                        Our Challenges
+                        Our Challenges (Sub-Contract)
                     </h1>
                 </div>
                 <div
