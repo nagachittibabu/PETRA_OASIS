@@ -348,12 +348,13 @@ export const ongoingProjects: CompanyProjects[] = [
         ],
     },
     {
-        company: "ABRAJ ELECTROMECHANICAL  WORK L.L.C",
-        logo: "/ongoing-projects/ABRAJ ELECTROMECHANICAL WORK L.L.C/logo.webp",
+        company: "Carawan Electrical & Mechanical Works LLC",
+        logo:"/ongoing-projects/CARWAN/logo.png",
         projects: [
-            { image: "/ongoing-projects/ABRAJ ELECTROMECHANICAL WORK L.L.C/img1.png", title: "E-167 villa @Emirates Hills" },
-            { image: "/ongoing-projects/ABRAJ ELECTROMECHANICAL WORK L.L.C/img2.png", title: "P-47 @ Dubai Hills" },
-            { image: "/ongoing-projects/ABRAJ ELECTROMECHANICAL WORK L.L.C/img3.png", title: "V004 villa @ Jumeirah Estate" },
+            { image: "/ongoing-projects/CARWAN/img.png", title: " EXPO VALLEY VILLAS & TOWNHOUSES" },
+            { image: "/ongoing-projects/CARWAN/img2.png", title: "Mudon Central Park Phase 1,2 3 & 4" },
+             { image: "/ongoing-projects/CARWAN/img3.jpeg", title: "Athlon by Aldar Package 1, 2 & 3 (1,492 Villas)" },
+             { image: "/ongoing-projects/CARWAN/img4.jpeg", title: "The Acres Phase 1 & 2 (351 Villas)" },
         ],
     },
     {
